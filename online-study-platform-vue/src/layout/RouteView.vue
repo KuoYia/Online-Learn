@@ -1,0 +1,37 @@
+<template>
+  <router-view/>
+</template>
+
+<script>
+export default {
+  name: 'RouteView',
+  props: {
+    keepAlive: {
+      type: Boolean,
+      default: true
+    }
+  },
+  data() {
+    return {}
+  },
+  // render () {
+  //   let meta=this.$route.meta
+  //   // const { $route: { meta } } = this
+  //   // const inKeep = (
+  //   //   <keep-alive>
+  //   //     <router-view />
+  //   //   </keep-alive>
+  //   // )
+  //   const notKeep = (
+  //       <template>
+  //         <router-view />
+  //       </template>
+  //
+  //   )
+  //   // 这里增加了 multiTab 的判断，当开启了 multiTab 时
+  //   // 应当全部组件皆缓存，否则会导致切换页面后页面还原成原始状态
+  //   // 若确实不需要，可改为 return meta.keepAlive ? inKeep : notKeep
+  //   return notKeep
+  // }
+}
+</script>

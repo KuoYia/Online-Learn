@@ -1,0 +1,2 @@
+(window["webpackJsonp"]=window["webpackJsonp"]||[]).push([["chunk-2d23028a"],{eaa9:function(e,n,o){"use strict";o.r(n);var t=o("7a23");function a(e,n,o,a,r,c){const p=Object(t["resolveComponent"])("router-view");return Object(t["openBlock"])(),Object(t["createBlock"])(p)}var r={name:"RouteView",props:{keepAlive:{type:Boolean,default:!0}},data(){return{}}},c=o("6b0d"),p=o.n(c);const u=p()(r,[["render",a]]);n["default"]=u}}]);
+//# sourceMappingURL=chunk-2d23028a.731a3474.js.map
