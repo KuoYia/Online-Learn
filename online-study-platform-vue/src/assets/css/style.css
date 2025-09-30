@@ -21,14 +21,14 @@ a {
     width: 100%;
     height: 100vh;
     overflow-x: hidden;
-    background: linear-gradient(to right bottom, rgb(104, 82, 199), rgb(118, 76, 173), #aba6dc);
+    background: linear-gradient(to right bottom, rgb(238, 0, 31), rgb(248, 226, 217), #fcd000);
 }
 
 .login .footer {
     padding: 20px 15px;
 
     font-size: 20px;
-    color: #6a5ba8;
+    color: #d53441;
     /*width: 1000px;*/
     background-color: rgba(255, 255, 255, 0.29);
     box-shadow: 0 -5px 10px 1px #b5adda;
@@ -127,4 +127,48 @@ a {
     border-radius: 5px;
     -webkit-box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
     background: rgba(0, 0, 0, 0.2);
+}
+
+
+
+
+/* 登录按钮样式 */
+.login .el-button--primary {
+    background-color: #ee001f; /* 默认背景色（和单选框一致） */
+    border-color: #ee001f;
+    height: 50px;
+    font-size: 18px;
+    font-family: 'ok';
+}
+
+/* 鼠标悬停状态 */
+.login .el-button--primary:hover {
+    background-color: #ee001f;
+    border-color: #ee001f;
+}
+
+/* 点击状态（active） */
+.login .el-button--primary:active {
+    background-color: #ee001f;
+    border-color: #ee001f;
+}
+
+/* --------------- 学生/教师/管理员 单选按钮样式 --------------- */
+/* 1. 未选中状态：文字颜色（默认是浅灰色，改成你想要的颜色，比如 #6A5BA8，和页脚文字色一致） */
+.login .el-radio-button__inner {
+    color: #6A5BA8; /* 未选中时的文字颜色 */
+    background-color: transparent; /* 未选中时按钮背景透明，更简洁 */
+    border-color: #DCDFE6; /* 未选中时按钮边框色（浅灰，避免突兀） */
+}
+
+/* 2. 选中状态：文字颜色（默认是白色，可根据需求调整，这里保持白色更清晰） */
+.login .el-radio-button.is-active .el-radio-button__inner {
+    color: #FFFFFF; /* 选中时的文字颜色（白色配 #7858C0 背景，对比度高） */
+    border-color: #7858C0; /* 选中时按钮边框色（和 fill 背景色一致） */
+}
+
+/* 3. 鼠标悬停未选中的按钮：文字和边框变色（增加交互反馈） */
+.login .el-radio-button:not(.is-active):hover .el-radio-button__inner {
+    color: #7858C0; /*  hover 时文字变主题色 */
+    border-color: #7858C0; /*  hover 时边框变主题色 */
 }
